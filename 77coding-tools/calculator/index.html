@@ -1,0 +1,183 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Smart Calculator - Free Online Calculator | 77cod_ing</title>
+    <meta name="description" content="Use 77cod_ing Smart Calculator for free. Perform basic and scientific calculations with a fast, modern and responsive online calculator.">
+    <meta name="keywords" content="online calculator, smart calculator, scientific calculator, free calculator">
+    <meta name="author" content="77cod_ing">
+    <meta name="theme-color" content="#080d1a">
+
+    <link rel="canonical" href="https://77cod-ing.github.io/calculator/">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <a href="/" class="logo">
+            <span>{ / }</span> 77cod_ing
+        </a>
+
+        <nav class="nav">
+            <a href="/">Home</a>
+            <a href="/Projects/">Projects</a>
+            <a href="/About/">About</a>
+        </nav>
+
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+            ☀
+        </button>
+    </header>
+
+    <main class="main-container">
+
+        <section class="intro">
+            <span class="eyebrow">FREE ONLINE TOOL</span>
+            <h1>Smart <span>Calculator</span></h1>
+            <p>
+                A fast and powerful online calculator for everyday
+                and scientific calculations.
+            </p>
+        </section>
+
+        <section class="calculator-section">
+
+            <div class="calculator">
+
+                <div class="calculator-header">
+                    <div class="calculator-brand">
+                        <span class="brand-icon">⌗</span>
+                        <span>CALCULATOR</span>
+                    </div>
+
+                    <button id="historyToggle" class="icon-btn" aria-label="Calculation history">
+                        ↶
+                    </button>
+                </div>
+
+                <div class="mode-switch">
+                    <button class="mode-btn active" data-mode="basic">
+                        Basic
+                    </button>
+
+                    <button class="mode-btn" data-mode="scientific">
+                        Scientific
+                    </button>
+                </div>
+
+                <div class="display">
+                    <div id="expression" class="expression"> </div>
+
+                    <div id="result" class="result" aria-live="polite">
+                        0
+                    </div>
+                </div>
+
+                <div id="scientificKeys" class="scientific-keys hidden">
+                    <button class="key scientific-key" data-action="sin">sin</button>
+                    <button class="key scientific-key" data-action="cos">cos</button>
+                    <button class="key scientific-key" data-action="tan">tan</button>
+                    <button class="key scientific-key" data-action="sqrt">√</button>
+                    <button class="key scientific-key" data-action="square">x²</button>
+                    <button class="key scientific-key" data-action="power">xʸ</button>
+                    <button class="key scientific-key" data-action="log">log</button>
+                    <button class="key scientific-key" data-action="ln">ln</button>
+                    <button class="key scientific-key" data-action="pi">π</button>
+                    <button class="key scientific-key" data-action="e">e</button>
+                </div>
+
+                <div class="keypad">
+
+                    <button class="key utility-key" data-action="clear">AC</button>
+                    <button class="key utility-key" data-action="sign">±</button>
+                    <button class="key utility-key" data-action="percent">%</button>
+                    <button class="key operator-key" data-value="/">÷</button>
+
+                    <button class="key" data-value="7">7</button>
+                    <button class="key" data-value="8">8</button>
+                    <button class="key" data-value="9">9</button>
+                    <button class="key operator-key" data-value="*">×</button>
+
+                    <button class="key" data-value="4">4</button>
+                    <button class="key" data-value="5">5</button>
+                    <button class="key" data-value="6">6</button>
+                    <button class="key operator-key" data-value="-">−</button>
+
+                    <button class="key" data-value="1">1</button>
+                    <button class="key" data-value="2">2</button>
+                    <button class="key" data-value="3">3</button>
+                    <button class="key operator-key" data-value="+">+</button>
+
+                    <button class="key utility-key" data-action="backspace">⌫</button>
+                    <button class="key" data-value="0">0</button>
+                    <button class="key" data-value=".">.</button>
+                    <button class="key equals-key" data-action="calculate">=</button>
+
+                </div>
+
+                <div class="calculator-footer">
+                    <span>⌨ Keyboard supported</span>
+                    <span>77cod_ing © 2026</span>
+                </div>
+
+            </div>
+
+            <aside id="historyPanel" class="history-panel hidden">
+                <div class="history-header">
+                    <h2>History</h2>
+                    <button id="clearHistory" class="clear-history">Clear</button>
+                </div>
+
+                <div id="historyList" class="history-list">
+                    <p class="empty-history">No calculations yet.</p>
+                </div>
+            </aside>
+
+        </section>
+
+        <section class="features">
+            <h2>Why Use Our Smart Calculator?</h2>
+
+            <div class="features-grid">
+
+                <article class="feature-card">
+                    <span>⚡</span>
+                    <h3>Fast Calculations</h3>
+                    <p>Get accurate results instantly without unnecessary steps.</p>
+                </article>
+
+                <article class="feature-card">
+                    <span>🧮</span>
+                    <h3>Scientific Mode</h3>
+                    <p>Perform advanced mathematical and scientific operations.</p>
+                </article>
+
+                <article class="feature-card">
+                    <span>📱</span>
+                    <h3>Fully Responsive</h3>
+                    <p>Enjoy a smooth experience on desktop, tablet and mobile.</p>
+                </article>
+
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <p>Made with care by <a href="/">77cod_ing</a></p>
+        <p>Free tools for developers and everyone.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
